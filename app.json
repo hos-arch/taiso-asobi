@@ -1,0 +1,14 @@
+{
+  "id": "taiso-asobi",
+  "title": "たいそう あそび",
+  "desc": "曲に合わせて、画面の人と一緒に体をうごかす。",
+  "url": "https://taiso-asobi.vbw.workers.dev/",
+  "order": [
+    9,
+    4
+  ],
+  "icon": "",
+  "thumb": "",
+  "group": "main",
+  "hidden": false
+}
